@@ -1,0 +1,25 @@
+{
+  "issue": 37,
+  "titulo": "Reel 01/12 10h: Dezembro lota cedo",
+  "quando": "2026-12-01T10:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-01-dezembro-3-passos/reel.mp4"
+      ],
+      "capa": "posts/2026-12-01-dezembro-3-passos/capa.jpg",
+      "legenda": "Dezembro lota primeiro nas sextas e sábados. São 3 passos pra fazer hoje, antes de a agenda fechar.\r\n\r\n1. Marque as folgas e os feriados da equipe antes de abrir os horários.\r\n2. Decida se vai ter horário estendido, em quais dias e até que horas.\r\n3. Anote quem já pediu encaixe. Quando surgir uma vaga, você sabe pra quem mandar mensagem.\r\n\r\nSalva pra fazer hoje. Você abre o horário estendido nas sextas ou nos sábados?\r\n\r\n#gestaodesalao #donadesalao #barbearia #agendacheia #clinicadeestetica\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-01-dezembro-3-passos/reel.mp4"
+      ],
+      "capa": "posts/2026-12-01-dezembro-3-passos/capa.jpg",
+      "legenda": "Dezembro lota primeiro nas sextas e sábados. 3 passos pra fazer hoje: marcar folgas e feriados da equipe, decidir o horário estendido e anotar quem já pediu encaixe. Salva pra fazer hoje.\r\n"
+    }
+  ]
+}
