@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-01-dezembro-3-passos/capa.jpg",
       "legenda": "Dezembro lota primeiro nas sextas e sábados. 3 passos pra fazer hoje: marcar folgas e feriados da equipe, decidir o horário estendido e anotar quem já pediu encaixe. Salva pra fazer hoje.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-01T13:17:03+00:00",
+      "id": "18114350645194350",
+      "link": "https://www.instagram.com/reel/DgaEOTFS2rs/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-01T13:17:31+00:00",
+      "id": "1179730894811868",
+      "link": "https://www.facebook.com/reel/1179730894811868/"
+    }
+  }
 }
