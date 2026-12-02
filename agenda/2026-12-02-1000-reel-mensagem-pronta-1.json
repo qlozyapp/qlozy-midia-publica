@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-02-mensagem-pronta-1/capa.jpg",
       "legenda": "Mensagem pronta nº 1: o aviso de dezembro pra mandar hoje às suas clientes. Copia, troca o que está entre colchetes e manda: \"Oi, [nome]! A agenda de dezembro já abriu e as sextas e os sábados costumam lotar primeiro. Quer garantir o seu? Me responde com o melhor dia e horário que eu já reservo pra você.\" Salva pra mandar hoje.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-02T13:21:30+00:00",
+      "id": "17967701496254650",
+      "link": "https://www.instagram.com/reel/Dgcph9EhZQj/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-02T13:21:50+00:00",
+      "id": "1962428758463164",
+      "link": "https://www.facebook.com/reel/1962428758463164/"
+    }
+  }
 }
