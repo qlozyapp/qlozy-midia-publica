@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-04-antes-da-primeira-cliente/capa.jpg",
       "legenda": "Não comece o dia só pela agenda. Antes do primeiro atendimento, veja quem ainda não confirmou amanhã, quem está na hora de voltar e quem faz aniversário. Manda pra quem abre o salão com você.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-04T19:58:14+00:00",
+      "id": "18350761873249930",
+      "link": "https://www.instagram.com/reel/DgiggZsyw04/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-04T19:58:59+00:00",
+      "id": "1130460849620228",
+      "link": "https://www.facebook.com/reel/1130460849620228/"
+    }
+  }
 }
