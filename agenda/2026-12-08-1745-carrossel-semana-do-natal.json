@@ -1,0 +1,35 @@
+{
+  "issue": 50,
+  "titulo": "Carrossel ter 08/12 17h45: A agenda da semana do Natal",
+  "quando": "2026-12-08T17:45:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-08-semana-do-natal/01.jpg",
+        "posts/2026-12-08-semana-do-natal/02.jpg",
+        "posts/2026-12-08-semana-do-natal/03.jpg",
+        "posts/2026-12-08-semana-do-natal/04.jpg",
+        "posts/2026-12-08-semana-do-natal/05.jpg",
+        "posts/2026-12-08-semana-do-natal/06.jpg",
+        "posts/2026-12-08-semana-do-natal/07.jpg"
+      ],
+      "legenda": "A semana do Natal vai de 21 a 24/12. São 5 coisas pra conferir até sexta, antes de aceitar mais horários.\r\n\r\nO último horário do dia 24 parece detalhe, mas é ele que decide a hora de ir embora. Conte a duração do serviço, não só a hora de começar.\r\n\r\nSalva e confere até sexta, com quem monta a agenda do lado.\r\n\r\n#gestaodesalao #donadesalao #agendacheia #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-08-semana-do-natal/01.jpg",
+        "posts/2026-12-08-semana-do-natal/02.jpg",
+        "posts/2026-12-08-semana-do-natal/03.jpg",
+        "posts/2026-12-08-semana-do-natal/04.jpg",
+        "posts/2026-12-08-semana-do-natal/05.jpg",
+        "posts/2026-12-08-semana-do-natal/06.jpg",
+        "posts/2026-12-08-semana-do-natal/07.jpg"
+      ],
+      "legenda": "Semana do Natal, de 21 a 24/12: confira até sexta os horários mais pedidos, as folgas, os encaixes, a confirmação da véspera e o último horário do dia 24. Salva pra olhar com a equipe.\r\n"
+    }
+  ]
+}
