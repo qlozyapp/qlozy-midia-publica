@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-09-grupo-da-equipe/capa.jpg",
       "legenda": "O grupo da equipe em dezembro. Qual mensagem chega mais aí: a troca de sábado ou o encaixe da prima?\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-09T23:21:53+00:00",
+      "id": "18385130038241064",
+      "link": "https://www.instagram.com/reel/DgvvzGhxsu9/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-09T23:22:17+00:00",
+      "id": "1195601209564791",
+      "link": "https://www.facebook.com/reel/1195601209564791/"
+    }
+  }
 }
