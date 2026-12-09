@@ -1,0 +1,25 @@
+{
+  "issue": 51,
+  "titulo": "O grupo da equipe em dezembro",
+  "quando": "2026-12-09T20:20:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-09-grupo-da-equipe/reel.mp4"
+      ],
+      "capa": "posts/2026-12-09-grupo-da-equipe/capa.jpg",
+      "legenda": "Dezembro no grupo da equipe: \"alguém cobre meu sábado?\", \"a cliente das 9h vai atrasar\", \"tem horário pra minha prima?\"\r\n\r\nTudo isso antes das 9h.\r\n\r\nQual chega mais aí: a troca de sábado ou o encaixe da prima?\r\n\r\n#donadesalao #salaodebeleza #barbearia #equipedesalao\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-09-grupo-da-equipe/reel.mp4"
+      ],
+      "capa": "posts/2026-12-09-grupo-da-equipe/capa.jpg",
+      "legenda": "O grupo da equipe em dezembro. Qual mensagem chega mais aí: a troca de sábado ou o encaixe da prima?\r\n"
+    }
+  ]
+}
