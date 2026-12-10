@@ -19,5 +19,19 @@
       ],
       "legenda": "Em dezembro, alguém vai desmarcar em cima da hora. Tenha uma lista de espera com nome, serviço, horários que servem e quem consegue vir na hora. Manda pra quem vive com horário vazio.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-10T13:21:19+00:00",
+      "id": "18086601197397952",
+      "link": "https://www.instagram.com/p/DgxP6skDX_V/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-10T13:21:24+00:00",
+      "id": "1399084659958627_122115505911527571",
+      "link": "https://www.facebook.com/122111164329527571/posts/122115505911527571"
+    }
+  }
 }
