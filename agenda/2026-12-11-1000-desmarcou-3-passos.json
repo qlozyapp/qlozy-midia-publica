@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-11-desmarcou-3-passos/capa.jpg",
       "legenda": "Desmarcou em cima da hora? Chame a lista de espera, depois quem pediu encaixe, e anote o motivo. Salva pra próxima.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-11T13:14:30+00:00",
+      "id": "18041852282656477",
+      "link": "https://www.instagram.com/reel/Dgzz3vgzheC/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-11T13:14:54+00:00",
+      "id": "1974993170547841",
+      "link": "https://www.facebook.com/reel/1974993170547841/"
+    }
+  }
 }
