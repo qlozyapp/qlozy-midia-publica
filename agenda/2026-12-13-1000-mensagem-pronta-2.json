@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-07-mensagem-pronta-2/capa.jpg",
       "legenda": "Mensagem pronta nº 2, pra quando pedem encaixe num dia lotado: \"Oi, [nome]! Nesse dia a agenda já está completa. Posso colocar você na lista de espera e aviso se abrir uma vaga. Se preferir, tenho [dia] às [hora]. Qual fica melhor pra você?\" Troca o que está entre colchetes e salva pra usar em dezembro.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-13T13:20:16+00:00",
+      "id": "18112915616640031",
+      "link": "https://www.instagram.com/reel/Dg4-HNGKwmA/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-13T13:20:46+00:00",
+      "id": "1690698706055718",
+      "link": "https://www.facebook.com/reel/1690698706055718/"
+    }
+  }
 }
