@@ -1,0 +1,25 @@
+{
+  "issue": 46,
+  "titulo": "Erro de agenda nº 2: atraso em dia cheio",
+  "quando": "2026-12-17T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-14-regra-atraso/reel.mp4"
+      ],
+      "capa": "posts/2026-12-14-regra-atraso/capa.jpg",
+      "legenda": "Erro de agenda nº 2: decidir o atraso na hora, com a cliente na porta.\r\n\r\nEm dia cheio, um atraso empurra todos os horários seguintes. Decide antes quanto dá pra encaixar e já avisa na confirmação.\r\n\r\nManda pra quem está com dezembro lotado.\r\n\r\n#salaodebeleza #donadesalao #barbearia #gestaodesalao\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-14-regra-atraso/reel.mp4"
+      ],
+      "capa": "posts/2026-12-14-regra-atraso/capa.jpg",
+      "legenda": "Erro de agenda nº 2: não ter regra pra cliente que atrasa em dia cheio. Decide antes quanto dá pra encaixar e avisa na confirmação.\r\n"
+    }
+  ]
+}
