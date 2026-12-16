@@ -1,0 +1,25 @@
+{
+  "issue": 38,
+  "titulo": "Erro de agenda nº 1: horário estendido sem combinar a comissão",
+  "quando": "2026-12-16T10:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-16-erro-agenda-1-comissao/reel.mp4"
+      ],
+      "capa": "posts/2026-12-16-erro-agenda-1-comissao/capa.jpg",
+      "legenda": "Erro de agenda nº 1: abrir horário estendido em dezembro sem combinar a comissão.\r\n\r\nCombina antes de abrir a agenda: quanto vale a hora extra, quem cobre cada horário e em que fechamento isso entra.\r\n\r\nManda pra quem vai abrir horário extra em dezembro.\r\n\r\n#salaodebeleza #donadesalao #barbearia #gestaodesalao\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-16-erro-agenda-1-comissao/reel.mp4"
+      ],
+      "capa": "posts/2026-12-16-erro-agenda-1-comissao/capa.jpg",
+      "legenda": "Erro de agenda nº 1: abrir horário estendido em dezembro sem combinar a comissão. Combina antes. Manda pra quem vai abrir horário extra.\r\n"
+    }
+  ]
+}
