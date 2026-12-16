@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-16-erro-agenda-1-comissao/capa.jpg",
       "legenda": "Erro de agenda nº 1: abrir horário estendido em dezembro sem combinar a comissão. Combina antes. Manda pra quem vai abrir horário extra.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-16T13:22:28+00:00",
+      "id": "18489923020118167",
+      "link": "https://www.instagram.com/reel/DhAswT1NzsE/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-16T13:22:52+00:00",
+      "id": "1546561374066825",
+      "link": "https://www.facebook.com/reel/1546561374066825/"
+    }
+  }
 }
