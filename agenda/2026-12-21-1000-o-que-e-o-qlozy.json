@@ -1,0 +1,33 @@
+{
+  "issue": 23,
+  "titulo": "O que é o Qlozy",
+  "quando": "2026-12-21T10:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-21-o-que-e-o-qlozy/01.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/02.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/03.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/04.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/05.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/06.jpg"
+      ],
+      "legenda": "O Qlozy junta agenda, equipe, clientes e financeiro num lugar só, pra quem atende com hora marcada.\r\n\r\nNa prática:\r\n• a agenda avisa quando o horário já está ocupado\r\n• cada profissional entra com o vínculo e a regra de comissão dele\r\n• o resumo do mês sai com filtro por profissional\r\n• os clientes ficam num cadastro só\r\n\r\nTeste grátis por 14 dias, sem cartão. Link na bio.\r\n\r\nHoje a sua agenda fica no papel ou no celular?\r\n\r\n#gestaodesalao #donadesalao #barbearia #clinicadeestetica\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-21-o-que-e-o-qlozy/01.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/02.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/03.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/04.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/05.jpg",
+        "posts/2026-12-21-o-que-e-o-qlozy/06.jpg"
+      ],
+      "legenda": "O Qlozy junta agenda, equipe, clientes e financeiro num lugar só, pra quem atende com hora marcada. Teste grátis por 14 dias, sem cartão: https://qlozy.com/?utm_source=facebook&utm_medium=social&utm_campaign=fixado-o-que-e\r\n"
+    }
+  ]
+}
