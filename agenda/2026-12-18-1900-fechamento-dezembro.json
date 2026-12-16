@@ -1,0 +1,25 @@
+{
+  "issue": 47,
+  "titulo": "Erro de agenda nº 3: fechamento de dezembro",
+  "quando": "2026-12-18T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-16-fechamento-dezembro/reel.mp4"
+      ],
+      "capa": "posts/2026-12-16-fechamento-dezembro/capa.jpg",
+      "legenda": "Erro de agenda nº 3: deixar o fechamento de dezembro pra decidir depois.\r\n\r\nCom Natal e Ano-Novo no fim do mês, a data escorrega e a equipe fica sem saber quando recebe. Marca agora e avisa todo mundo.\r\n\r\nManda pra quem fecha o mês da equipe.\r\n\r\n#salaodebeleza #donadesalao #barbearia #gestaodesalao\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-16-fechamento-dezembro/reel.mp4"
+      ],
+      "capa": "posts/2026-12-16-fechamento-dezembro/capa.jpg",
+      "legenda": "Erro de agenda nº 3: não combinar o dia do fechamento de dezembro. Com Natal e Ano-Novo no meio, a data escorrega. Marca agora e avisa a equipe.\r\n"
+    }
+  ]
+}
