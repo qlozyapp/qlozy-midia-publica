@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-14-regra-atraso/capa.jpg",
       "legenda": "Erro de agenda nº 2: não ter regra pra cliente que atrasa em dia cheio. Decide antes quanto dá pra encaixar e avisa na confirmação.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-17T22:20:37+00:00",
+      "id": "18107868734561420",
+      "link": "https://www.instagram.com/reel/DhEPIfGRcQo/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-17T22:21:07+00:00",
+      "id": "1491139212985089",
+      "link": "https://www.facebook.com/reel/1491139212985089/"
+    }
+  }
 }
