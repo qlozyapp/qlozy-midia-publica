@@ -1,0 +1,25 @@
+{
+  "issue": 33,
+  "titulo": "A agenda que passa da meia-noite",
+  "quando": "2027-01-05T10:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-11-27-agenda-meia-noite/reel.mp4"
+      ],
+      "capa": "posts/2026-11-27-agenda-meia-noite/capa.jpg",
+      "legenda": "Atendimento das 20h às 2h não deveria virar dois agendamentos.\r\n\r\nQuando a sessão passa da meia-noite, ela continua sendo uma coisa só. Em muita agenda ela vira duas, uma em cada dia.\r\n\r\nNo Qlozy, o agendamento que cruza a meia-noite fica inteiro, e a escala de quem trabalha das 20h às 2h vira um turno só.\r\n\r\nManda pra quem fecha depois da meia-noite.\r\n\r\n#gestaodenegocios #empreendedorismo #pequenosnegocios #prestadordeservico\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-11-27-agenda-meia-noite/reel.mp4"
+      ],
+      "capa": "posts/2026-11-27-agenda-meia-noite/capa.jpg",
+      "legenda": "Seu atendimento passou da meia-noite. E a sua agenda?\r\n\r\nEm muita agenda, a sessão das 20h às 2h vira duas, uma em cada dia. No Qlozy, o horário que cruza a meia-noite fica inteiro. Marca aqui quem fecha depois da meia-noite.\r\n\r\nhttps://qlozy.com/?utm_source=facebook&utm_medium=social&utm_campaign=agenda-meia-noite\r\n"
+    }
+  ]
+}
