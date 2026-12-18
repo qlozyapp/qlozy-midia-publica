@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-16-fechamento-dezembro/capa.jpg",
       "legenda": "Erro de agenda nº 3: não combinar o dia do fechamento de dezembro. Com Natal e Ano-Novo no meio, a data escorrega. Marca agora e avisa a equipe.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-18T21:37:21+00:00",
+      "id": "17970638103248757",
+      "link": "https://www.instagram.com/reel/DhGu-gPhdJj/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-18T21:37:39+00:00",
+      "id": "1656126609592109",
+      "link": "https://www.facebook.com/reel/1656126609592109/"
+    }
+  }
 }
