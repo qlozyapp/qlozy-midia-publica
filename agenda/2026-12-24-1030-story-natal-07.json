@@ -17,5 +17,19 @@
         "posts/2026-12-21-stories-semana-natal/07.jpg"
       ]
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-24T14:20:54+00:00",
+      "id": "18123927713118918",
+      "link": "https://www.instagram.com/stories/qlozyapp/4059264403526909496"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-24T14:20:59+00:00",
+      "id": "1910772980094134",
+      "link": null
+    }
+  }
 }
