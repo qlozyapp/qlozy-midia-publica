@@ -1,0 +1,35 @@
+{
+  "issue": 59,
+  "titulo": "5 números de 2026",
+  "quando": "2026-12-28T10:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-28-5-numeros-do-ano/01.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/02.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/03.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/04.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/05.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/06.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/07.jpg"
+      ],
+      "legenda": "5 números de 2026 pra anotar antes de virar o ano. Cabe numa folha só, e o 5º já serve pra janeiro.\r\n\r\nNão tem o ano inteiro registrado? Anote com os meses que você tem e marque quais faltam. Pra 2027, já dá pra começar certo no dia 2.\r\n\r\nSalva e anota até dia 31. Qual dos cinco você já sabe de cabeça?\r\n\r\n#gestaodesalao #donadesalao #barbearia #empreendedorismo\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-28-5-numeros-do-ano/01.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/02.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/03.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/04.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/05.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/06.jpg",
+        "posts/2026-12-28-5-numeros-do-ano/07.jpg"
+      ],
+      "legenda": "5 números de 2026 pra anotar antes de virar o ano: atendimentos, o que entrou e o que ficou, o mês mais fraco, as faltas sem aviso e quem não volta há 3 meses. Salva e anota até dia 31.\r\n"
+    }
+  ]
+}
