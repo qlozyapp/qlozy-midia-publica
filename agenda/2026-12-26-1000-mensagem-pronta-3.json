@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-22-mensagem-pronta-3/capa.jpg",
       "legenda": "Mensagem pronta nº 3, pra avisar que você vai fechar no fim do ano: \"Oi, [nome]! Vamos fechar de [dia] a [dia] e voltamos em [dia], às [hora]. Quer deixar seu horário de janeiro marcado? Me responde com o melhor dia que eu já reservo.\" Troca o que está entre colchetes e manda hoje.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-26T13:22:23+00:00",
+      "id": "18507299677099947",
+      "link": "https://www.instagram.com/reel/Dhacr7PqpzF/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-26T13:22:47+00:00",
+      "id": "1841767500424711",
+      "link": "https://www.facebook.com/reel/1841767500424711/"
+    }
+  }
 }
