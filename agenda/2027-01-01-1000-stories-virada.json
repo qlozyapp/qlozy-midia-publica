@@ -1,0 +1,9 @@
+{
+  "issue": 70,
+  "titulo": "Feliz 2027",
+  "quando": "2027-01-01T10:00:00-03:00",
+  "postagens": [
+    {"rede": "instagram", "tipo": "story", "midias": ["posts/2026-12-31-stories-virada/02.jpg"]},
+    {"rede": "facebook", "tipo": "story", "midias": ["posts/2026-12-31-stories-virada/02.jpg"]}
+  ]
+}
