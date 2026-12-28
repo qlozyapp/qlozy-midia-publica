@@ -1,0 +1,31 @@
+{
+  "issue": 76,
+  "titulo": "Confirma horário um por um?",
+  "quando": "2026-12-28T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-27-pedir-confirmacao/01.jpg",
+        "posts/2026-12-27-pedir-confirmacao/02.jpg",
+        "posts/2026-12-27-pedir-confirmacao/03.jpg",
+        "posts/2026-12-27-pedir-confirmacao/04.jpg",
+        "posts/2026-12-27-pedir-confirmacao/05.jpg"
+      ],
+      "legenda": "Confirma horário um por um? No Qlozy, o pedido de confirmação sai sozinho pelo WhatsApp.\r\n\r\nVocê escolhe com quanto tempo de antecedência ele vai. A cliente toca em Confirmar, Remarcar ou Cancelar, e a agenda muda com a resposta dela. Entre 21h e 8h, nada é enviado.\r\n\r\nPrecisa do módulo WhatsApp, que não faz parte do plano Grátis.\r\n\r\nManda para quem passa a noite confirmando horário.\r\n\r\n#gestaodesalao #agendamentos #gestaodeagenda #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2026-12-27-pedir-confirmacao/01.jpg",
+        "posts/2026-12-27-pedir-confirmacao/02.jpg",
+        "posts/2026-12-27-pedir-confirmacao/03.jpg",
+        "posts/2026-12-27-pedir-confirmacao/04.jpg",
+        "posts/2026-12-27-pedir-confirmacao/05.jpg"
+      ],
+      "legenda": "Confirma horário um por um? No Qlozy, o pedido sai sozinho pelo WhatsApp. A cliente confirma, remarca ou cancela com um toque, e a agenda muda. Precisa do módulo WhatsApp, que não faz parte do plano Grátis.\r\n\r\nConhece alguém que passa a noite confirmando horário? Manda este post para essa pessoa.\r\n"
+    }
+  ]
+}
