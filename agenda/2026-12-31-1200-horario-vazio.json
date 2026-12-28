@@ -1,0 +1,25 @@
+{
+  "issue": 77,
+  "titulo": "Confirmou e não veio? Prepare uma alternativa",
+  "quando": "2026-12-31T12:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-31-horario-vazio/reel.mp4"
+      ],
+      "capa": "posts/2026-12-31-horario-vazio/capa.jpg",
+      "legenda": "Confirmou e não veio? O horário vazio pode mudar o ritmo do dia inteiro.\r\n\r\nDeixe uma lista de pessoas interessadas preparada para consultar quando uma vaga abrir. Combine a disponibilidade antes de prometer o horário.\r\n\r\nManda pra quem organiza a agenda com você.\r\n\r\n#gestaodeagenda #agendamentos #salaodebeleza #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "reel",
+      "midias": [
+        "posts/2026-12-31-horario-vazio/reel.mp4"
+      ],
+      "capa": "posts/2026-12-31-horario-vazio/capa.jpg",
+      "legenda": "Um horário confirmado ficou vazio? Deixe uma lista de interessados preparada e combine a disponibilidade antes de oferecer a vaga. Manda pra quem organiza a agenda.\r\n"
+    }
+  ]
+}
