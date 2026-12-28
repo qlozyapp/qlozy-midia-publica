@@ -1,0 +1,23 @@
+{
+  "issue": 78,
+  "titulo": "Combine a regra do encaixe",
+  "quando": "2027-01-01T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "imagem",
+      "midias": [
+        "posts/2027-01-01-regra-encaixe/01.jpg"
+      ],
+      "legenda": "O pedido de encaixe chega e ninguém sabe quem pode aceitar? Combine a regra antes de a agenda encher.\r\n\r\nDefina com a equipe quem decide e quanto tempo precisa ficar livre para cada atendimento. Assim, a resposta não depende de uma decisão na correria.\r\n\r\nSalva para combinar na primeira reunião do ano.\r\n\r\n#gestaodeagenda #agendamentos #salaodebeleza #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "imagem",
+      "midias": [
+        "posts/2027-01-01-regra-encaixe/01.jpg"
+      ],
+      "legenda": "Antes do primeiro encaixe do ano, combine quem decide e quanto tempo cabe na agenda. Salva para conversar com a equipe.\r\n"
+    }
+  ]
+}
