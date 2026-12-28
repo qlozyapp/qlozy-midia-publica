@@ -31,5 +31,19 @@
       ],
       "legenda": "5 números de 2026 pra anotar antes de virar o ano: atendimentos, o que entrou e o que ficou, o mês mais fraco, as faltas sem aviso e quem não volta há 3 meses. Salva e anota até dia 31.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-28T13:12:51+00:00",
+      "id": "18061748321584621",
+      "link": "https://www.instagram.com/p/DhflQTmnZed/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-28T13:13:05+00:00",
+      "id": "1399084659958627_122118521325527571",
+      "link": "https://www.facebook.com/122111164329527571/posts/122118521325527571"
+    }
+  }
 }
