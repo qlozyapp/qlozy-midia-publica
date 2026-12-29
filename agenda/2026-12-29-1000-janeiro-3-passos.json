@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-29-janeiro-3-passos/capa.jpg",
       "legenda": "Janeiro ainda está vazio? Chame quem veio em dezembro, ofereça dois horários prontos e marque o retorno na saída. Salva e começa hoje.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-29T13:19:33+00:00",
+      "id": "17929943562462945",
+      "link": "https://www.instagram.com/reel/DhiKv_Az-C-/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2026-12-29T13:19:57+00:00",
+      "id": "1043477482152508",
+      "link": "https://www.facebook.com/reel/1043477482152508/"
+    }
+  }
 }
