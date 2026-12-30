@@ -1,0 +1,23 @@
+{
+  "issue": 80,
+  "titulo": "Mudou o horário? Remarque pela agenda",
+  "quando": "2027-01-03T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "imagem",
+      "midias": [
+        "posts/2027-01-03-remarcar-agenda/01.jpg"
+      ],
+      "legenda": "Mudou o horário no meio do atendimento? Na agenda do Qlozy, abra o atendimento e encontre a opção Remarcar.\r\n\r\nManda pra quem divide a agenda com você.\r\n\r\n#gestaodeagenda #agendamentos #salaodebeleza #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "imagem",
+      "midias": [
+        "posts/2027-01-03-remarcar-agenda/01.jpg"
+      ],
+      "legenda": "Mudou o horário? Abra o atendimento na agenda do Qlozy e encontre Remarcar. Manda pra quem divide a agenda com você.\r\n"
+    }
+  ]
+}
