@@ -1,0 +1,29 @@
+{
+  "issue": 79,
+  "titulo": "Prepare o espaço para voltar a atender",
+  "quando": "2027-01-02T12:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2027-01-02-volta-a-atender/01.jpg",
+        "posts/2027-01-02-volta-a-atender/02.jpg",
+        "posts/2027-01-02-volta-a-atender/03.jpg",
+        "posts/2027-01-02-volta-a-atender/04.jpg"
+      ],
+      "legenda": "Antes de voltar a atender, confira materiais, equipamentos e o espaço de trabalho.\r\n\r\nSão três checagens para preparar o primeiro dia. Salva para revisar com a equipe.\r\n\r\n#gestaodeagenda #agendamentos #salaodebeleza #barbearia\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2027-01-02-volta-a-atender/01.jpg",
+        "posts/2027-01-02-volta-a-atender/02.jpg",
+        "posts/2027-01-02-volta-a-atender/03.jpg",
+        "posts/2027-01-02-volta-a-atender/04.jpg"
+      ],
+      "legenda": "Antes de voltar a atender, confira materiais, equipamentos e espaço de trabalho. Salva para revisar com a equipe.\r\n"
+    }
+  ]
+}
