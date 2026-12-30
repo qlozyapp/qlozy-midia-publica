@@ -21,5 +21,19 @@
       "capa": "posts/2026-12-30-uma-regra-2027/capa.jpg",
       "legenda": "10 metas pra 2027? Escolha 1 regra de agenda: confirmação na véspera, limite de atraso ou prazo pra desmarcar. Manda pra quem divide a agenda com você.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2026-12-30T13:16:17+00:00",
+      "id": "17933862309443277",
+      "link": "https://www.instagram.com/reel/DhkvKmsRbWE/"
+    },
+    "facebook": {
+      "status": "erro",
+      "erro": "HTTP 400: Unsupported get request. Object with ID '4712131502409058' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100, subcode 33)",
+      "tentativas": 1,
+      "em": "2026-12-30T13:16:23+00:00"
+    }
+  }
 }
