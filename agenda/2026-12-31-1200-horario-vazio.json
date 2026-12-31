@@ -21,5 +21,17 @@
       "capa": "posts/2026-12-31-horario-vazio/capa.jpg",
       "legenda": "Um horário confirmado ficou vazio? Deixe uma lista de interessados preparada e combine a disponibilidade antes de oferecer a vaga. Manda pra quem organiza a agenda.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "vencido",
+      "em": "2026-12-31T18:17:06+00:00",
+      "obs": "passou mais de 3:00:00 do horário sem publicar; publique pelo celular"
+    },
+    "facebook": {
+      "status": "vencido",
+      "em": "2026-12-31T18:17:06+00:00",
+      "obs": "passou mais de 3:00:00 do horário sem publicar; publique pelo celular"
+    }
+  }
 }
