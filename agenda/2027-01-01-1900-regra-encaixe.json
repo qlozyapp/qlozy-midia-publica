@@ -19,5 +19,17 @@
       ],
       "legenda": "Antes do primeiro encaixe do ano, combine quem decide e quanto tempo cabe na agenda. Salva para conversar com a equipe.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "vencido",
+      "em": "2027-01-02T01:42:32+00:00",
+      "obs": "passou mais de 3:00:00 do horário sem publicar; publique pelo celular"
+    },
+    "facebook": {
+      "status": "vencido",
+      "em": "2027-01-02T01:42:32+00:00",
+      "obs": "passou mais de 3:00:00 do horário sem publicar; publique pelo celular"
+    }
+  }
 }
