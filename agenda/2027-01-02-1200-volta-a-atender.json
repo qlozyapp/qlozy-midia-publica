@@ -25,5 +25,19 @@
       ],
       "legenda": "Antes de voltar a atender, confira materiais, equipamentos e espaço de trabalho. Salva para revisar com a equipe.\r\n"
     }
-  ]
+  ],
+  "resultado": {
+    "instagram": {
+      "status": "publicado",
+      "em": "2027-01-02T15:14:41+00:00",
+      "id": "18364766845223509",
+      "link": "https://www.instagram.com/p/DhsrLHZmI9M/"
+    },
+    "facebook": {
+      "status": "publicado",
+      "em": "2027-01-02T15:14:50+00:00",
+      "id": "1399084659958627_122119396065527571",
+      "link": "https://www.facebook.com/122111164329527571/posts/122119396065527571"
+    }
+  }
 }
