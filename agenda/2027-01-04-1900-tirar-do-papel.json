@@ -1,0 +1,33 @@
+{
+  "issue": 67,
+  "titulo": "4 coisas pra tirar do papel",
+  "quando": "2027-01-04T19:00:00-03:00",
+  "postagens": [
+    {
+      "rede": "instagram",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2027-01-04-tirar-do-papel/01.jpg",
+        "posts/2027-01-04-tirar-do-papel/02.jpg",
+        "posts/2027-01-04-tirar-do-papel/03.jpg",
+        "posts/2027-01-04-tirar-do-papel/04.jpg",
+        "posts/2027-01-04-tirar-do-papel/05.jpg",
+        "posts/2027-01-04-tirar-do-papel/06.jpg"
+      ],
+      "legenda": "4 coisas pra tirar do papel antes de a agenda de janeiro encher. A nº 2 é a que mais dá discussão no fim do mês.\r\n\r\nConfirmação de horário, comissão, ficha de anamnese e cartão fidelidade. Nenhuma delas precisa de caderno, calculadora nem carimbo.\r\n\r\nSalva e risca um por semana de janeiro.\r\n\r\n#gestaodesalao #donadesalao #salaodebeleza #esteticista\r\n"
+    },
+    {
+      "rede": "facebook",
+      "tipo": "carrossel",
+      "midias": [
+        "posts/2027-01-04-tirar-do-papel/01.jpg",
+        "posts/2027-01-04-tirar-do-papel/02.jpg",
+        "posts/2027-01-04-tirar-do-papel/03.jpg",
+        "posts/2027-01-04-tirar-do-papel/04.jpg",
+        "posts/2027-01-04-tirar-do-papel/05.jpg",
+        "posts/2027-01-04-tirar-do-papel/06.jpg"
+      ],
+      "legenda": "4 coisas pra tirar do papel em janeiro: confirmação de horário, comissão, anamnese e cartão fidelidade. Salva e risca uma por semana.\r\n"
+    }
+  ]
+}
